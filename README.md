@@ -1,3 +1,6 @@
+## Live Demo
+
+[Click here to use my Personal Expense Tracker](https://mrsumit-sa.github.io/personal-expense-tracker/)
 # Personal Expense Tracker
 
 A simple and user-friendly Personal Expense Tracker built using HTML, CSS, and JavaScript. This project helps students manage their daily expenses, set a monthly budget, and track their spending.
