@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Expense Tracker</h1>
+        <p>Manage your daily expenses easily.</p>
+
+        <div class="form-box">
+           <h2>Set Monthly Budget</h2>
+
+         <input type="number" id="budget"
+        placeholder="Enter your monthly budget">
+
+       <button id="set-budget">Set Budget</button>
+
+        <h3 id="remaining">Remaining Balance: ₹0</h3>
+    </div>
+
+
+        <div class="summary">
+            <div class="card">
+                <h3>Total Balance</h3>
+                <h2 id="balance">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <h2 id="total">₹0</h2>
+            </div>
+        </div>
+
+        <div class="form-box">
+            <h2>Add New Expense</h2>
+
+            <form id="expense-form">
+                <input type="text" id="title"
+                    placeholder="Expense name" required>
+
+                <input type="number" id="amount"
+                    placeholder="Amount" min="1" step="0.01" required>
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option>Food</option>
+                    <option>Travel</option>
+                    <option>Education</option>
+                    <option>Shopping</option>
+                    <option>Other</option>
+                </select>
+
+                <button type="submit">Add Expense</button>
+            </form>
+        </div>
+         <div class="form-box">
+            <h2>Expense Analytics</h2>
+            <canvas id="expenseChart"></canvas>
+        </div>
+
+        <div class="expense-list">
+            <h2>Recent Expenses</h2>
+            <ul id="list"></ul>
+        </div>
+
+<div class="search-box">
+    <input type="text" id="search"
+        placeholder="Search expense...">
+
+    <select id="filter">
+        <option value="All">All Categories</option>
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Education">Education</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Other">Other</option>
+    </select>
+</div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> 
+    <script src="script.js"></script>
+</body>
+</html>
